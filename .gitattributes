@@ -1,0 +1,5 @@
+# Preserve downloadable samples byte-for-byte on Windows and other platforms.
+download/*.csv binary
+download/*.pdf binary
+download/*.xlsx binary
+download/*.docx binary
